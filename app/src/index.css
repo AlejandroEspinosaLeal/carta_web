@@ -1,0 +1,115 @@
+@import url('https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;500;600;700;800;900&family=Lora:wght@400;500;600;700&display=swap');
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    --background: 0 0% 100%;
+    --foreground: 240 10% 3.9%;
+    --card: 0 0% 100%;
+    --card-foreground: 240 10% 3.9%;
+    --popover: 0 0% 100%;
+    --popover-foreground: 240 10% 3.9%;
+    --primary: 240 5.9% 10%;
+    --primary-foreground: 0 0% 98%;
+    --secondary: 240 4.8% 95.9%;
+    --secondary-foreground: 240 5.9% 10%;
+    --muted: 240 4.8% 95.9%;
+    --muted-foreground: 240 3.8% 46.1%;
+    --accent: 240 4.8% 95.9%;
+    --accent-foreground: 240 5.9% 10%;
+    --destructive: 0 84.2% 60.2%;
+    --destructive-foreground: 0 0% 98%;
+    --border: 240 5.9% 90%;
+    --input: 240 5.9% 90%;
+    --ring: 240 5.9% 10%;
+    --radius: 0.625rem;
+    --sidebar-background: 0 0% 98%;
+    --sidebar-foreground: 240 5.3% 26.1%;
+    --sidebar-primary: 240 5.9% 10%;
+    --sidebar-primary-foreground: 0 0% 98%;
+    --sidebar-accent: 240 4.8% 95.9%;
+    --sidebar-accent-foreground: 240 5.9% 10%;
+    --sidebar-border: 220 13% 91%;
+    --sidebar-ring: 217.2 91.2% 59.8%;
+
+    --roche-gold: #C9A84C;
+    --roche-gold-light: #D4B96A;
+    --roche-gold-dark: #A88B3A;
+    --roche-brown: #3D2B1F;
+    --roche-brown-light: #5C4033;
+    --roche-cream: #F5F0E1;
+    --roche-cream-dark: #E8DFC8;
+    --roche-salmon: #D4A574;
+    --roche-section-gold: #C9A84C;
+    --roche-section-salmon: #D4A574;
+    --roche-section-green: #8FA68E;
+    --roche-section-pink: #C9A0A0;
+  }
+}
+
+@layer base {
+  * {
+    @apply border-border;
+  }
+  body {
+    font-family: 'Lora', serif;
+    background-color: var(--roche-cream);
+    color: var(--roche-brown);
+  }
+}
+
+@layer components {
+  .font-display {
+    font-family: 'Playfair Display', serif;
+  }
+
+  .font-body {
+    font-family: 'Lora', serif;
+  }
+
+  .menu-section {
+    border: 3px solid var(--roche-brown);
+    position: relative;
+  }
+
+  .menu-section-gold {
+    background-color: var(--roche-section-gold);
+  }
+
+  .menu-section-salmon {
+    background-color: var(--roche-section-salmon);
+  }
+
+  .menu-section-green {
+    background-color: var(--roche-section-green);
+  }
+
+  .menu-section-pink {
+    background-color: var(--roche-section-pink);
+  }
+
+  .menu-title {
+    font-family: 'Playfair Display', serif;
+    font-weight: 700;
+    letter-spacing: 0.05em;
+  }
+
+  .dotted-line {
+    border-bottom: 2px dotted var(--roche-brown);
+  }
+
+  .allergen-icon {
+    width: 16px;
+    height: 16px;
+    border-radius: 50%;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 10px;
+    font-weight: bold;
+    color: white;
+  }
+}
